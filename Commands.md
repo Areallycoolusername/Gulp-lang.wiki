@@ -1,4 +1,4 @@
-Here in this wiki, you'll find a list of all 128 commands in Gulp.
+Here in this wiki, you'll find a list of all 128 commands in Gulp. (Incomplete).
 
 # Commands
 | Command | Function |
